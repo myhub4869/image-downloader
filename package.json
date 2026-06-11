@@ -1,0 +1,13 @@
+{
+    "name": "profile-backup",
+    "version": "1.0.0",
+    "description": "profile image backup tool",
+    "main": "script.js",
+    "scripts": {
+        "start": "node script.js"
+    },
+    "dependencies": {
+        "puppeteer": "^22.0.0",
+        "dotenv": "^16.0.0"
+    }
+}

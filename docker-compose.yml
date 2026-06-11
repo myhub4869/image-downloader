@@ -1,0 +1,7 @@
+services:
+  profile-backup:
+    build: .
+    env_file:
+      - .env                          # .envを自動で読み込む
+    volumes:
+      - ./downloaded_images:/app/downloaded_images
